@@ -116,5 +116,6 @@ st.write('Ver.1.3.0   2022.5.15 Google map link機能を追加')
 st.write('Ver.1.4.0   2022.7.22 発熱がある場合のリンク先を追加')
 st.write('Ver.1.5.0   2022.8.5 検査キット取扱薬局検索システムへのリンクを追加')
 st.write('※iPhoneSE3にて動作確認')
-st.write('Copyright © kuboyemon at Yaita PS from Tochigi PD')
+st.write('Copyright © 2022 kuboyemon')
+st.write('Personal Development Project')
 
